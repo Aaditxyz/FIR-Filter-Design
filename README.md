@@ -9,11 +9,11 @@ This project focuses on the design and implementation of FIR (Finite Impulse Res
 - Signal Processing
 
 ## Tools Used
-- MATLAB / Python
+- VERILOG
 - DSP Concepts
 
 ## Output
-- Frequency response graphs
+- Frequency response waveform
 - Signal filtering analysis
 
 ## Applications
